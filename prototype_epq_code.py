@@ -8,7 +8,6 @@ Created on Sat Nov 14 18:24:29 2026
 ## Imports
 import cantera as ct
 import matplotlib.pyplot as plt
-import numpy as np
 
 
 
