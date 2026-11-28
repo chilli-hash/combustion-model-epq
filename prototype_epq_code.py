@@ -88,11 +88,12 @@ while (simulation.time < 0.05):
 ''' Now that I've gotten the temperatures and concentrations of the
 reaction over time, I will plot my data '''
 
-fig = plt.figure(figsize=(10.6, 3.6), facecolor="#f2c7ca")
+fig = plt.figure(figsize=(11.2, 4.6), facecolor="#f2c7ca")
 axes = fig.subplots(1, 2)
 fig.suptitle(("Combustion of " + str(molFuel) + " moles of fuel and " + str(molAir) + " moles of air:"))
 lineColour = ""
 
+fig.supxlabel("Time (ms)")
 axes[0].plot(simTimes, temperatures, color="#bb7a05")
 axes[0].set_ylabel("Temperature (K)")
 axes[1].plot(simTimes, concentrations, color="#2ca4d7")
